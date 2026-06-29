@@ -8,5 +8,6 @@ ASAC-DE-bigkk 조직의 **기본(default) 커뮤니티 파일** 저장소.
   - 🐛 버그 신고 (`bug_report.yml`)
   - ✨ 기능 제안 (`feature_request.yml`)
   - 📥 데이터 적재 요청 (`data-ingestion.yml`)
+- `.github/PULL_REQUEST_TEMPLATE.md` — 조직 공용 PR 템플릿
 
-> 특정 repo가 자체 `.github/ISSUE_TEMPLATE/` 를 가지면 그 repo에서는 자체 템플릿이 우선합니다.
+> 특정 repo가 자체 `.github/ISSUE_TEMPLATE/` 또는 PR 템플릿을 가지면 그 repo에서는 자체 템플릿이 우선합니다.
