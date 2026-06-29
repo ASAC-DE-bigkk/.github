@@ -1,6 +1,6 @@
-# .github — 조직 기본 공통 파일
+# .github — 공통 파일
 
-ASAC-DE-bigkk 조직의 **기본(default) 커뮤니티 헬스 파일** 저장소.
+ASAC-DE-bigkk 조직의 **기본(default) 커뮤니티 파일** 저장소.
 여기 둔 파일은 자체 파일이 없는 조직 내 모든 repo에 자동 적용됩니다.
 
 ## 현재 제공
